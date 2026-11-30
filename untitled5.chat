@@ -1,50 +1,50 @@
 {
   "messages": [
     {
-      "time": 1793638123.6620157,
       "raw_time": false,
-      "type": "msg",
       "id": "972d0170-9c2d-4fe6-aa78-c3b8a112eb8e",
       "sender": "8a2d63874f43422fafc9a1d0acb5cc8e",
+      "time": 1793638123.6620157,
       "body": "Plot uk_viewers (y-axis) against first_aired (x-axis). Color the points by factor(holiday).",
       "metadata": {
-        "model": {
-          "id": null,
-          "settings": {}
-        },
         "settings": {},
+        "model": {
+          "settings": {},
+          "id": null
+        },
         "to_persona": "jupyter-ai-personas::jupyter_ai::JupyternautPersona"
-      }
+      },
+      "type": "msg"
     }
   ],
   "users": {
     "8a2d63874f43422fafc9a1d0acb5cc8e": {
-      "name": "Anonymous Eukelade",
+      "avatar_url": null,
+      "color": "var(--jp-collaborator-color7)",
       "display_name": "Anonymous Eukelade",
-      "initials": "AE",
+      "username": "8a2d63874f43422fafc9a1d0acb5cc8e",
       "mention_name": "Anonymous-Eukelade",
       "bot": false,
-      "color": "var(--jp-collaborator-color7)",
-      "username": "8a2d63874f43422fafc9a1d0acb5cc8e",
-      "avatar_url": null
+      "name": "Anonymous Eukelade",
+      "initials": "AE"
     },
     "jupyter-ai-personas::jupyter_ai_acp_client::CopilotAcpPersona": {
-      "bot": true,
+      "initials": null,
+      "avatar_url": "/api/ai/avatars/jupyter-ai-personas%3A%3Ajupyter_ai_acp_client%3A%3ACopilotAcpPersona",
       "color": null,
-      "display_name": "Copilot",
+      "bot": true,
       "username": "jupyter-ai-personas::jupyter_ai_acp_client::CopilotAcpPersona",
       "name": "Copilot",
-      "initials": null,
-      "avatar_url": "/api/ai/avatars/jupyter-ai-personas%3A%3Ajupyter_ai_acp_client%3A%3ACopilotAcpPersona"
+      "display_name": "Copilot"
     },
     "hidden::jupyter_ai_system": {
-      "initials": null,
-      "avatar_url": null,
       "color": null,
       "bot": true,
+      "initials": null,
       "username": "hidden::jupyter_ai_system",
-      "display_name": "System",
-      "name": "System"
+      "avatar_url": null,
+      "name": "System",
+      "display_name": "System"
     }
   },
   "attachments": {},
